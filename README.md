@@ -12,9 +12,11 @@ Interested in software development, cloud computing, data science, and automatio
 
 ## Featured Projects
 
-- **[IT Budget Strategist](YOUR_REPOSITORY_LINK)** — AI-powered IT budgeting application built with Node.js, Express, SQLite, and Google Gemini. 1st Place at Southwest MN Hacks.
-- **[Student Planner](YOUR_REPOSITORY_LINK)** — C# desktop application using Windows Forms and SQLite to manage courses, assignments, availability, and personalized schedules.
-- **[Hex Game AI](YOUR_REPOSITORY_LINK)** — C++ implementation of Hex featuring graph-based board representation, DFS-based win detection, and Monte Carlo simulation.
+## Featured Projects
+
+- **[Student Planner](https://github.com/User340383/StudentPlanner)** — C# desktop application using Windows Forms and SQLite to manage courses, tasks, availability, and commitments while automatically generating personalized study schedules.
+- **[Hex Game AI](https://github.com/User340383/hex-game-ai)** — C++ implementation of Hex featuring graph-based board representation, DFS-based win detection, and a Monte Carlo computer opponent.
+- **IT Budget Strategist** — Collaborative AI-powered IT budgeting application developed with Node.js, Express, SQLite, and Google Gemini. 1st Place at Southwest MN Hacks.
 
 ## Contact
 
